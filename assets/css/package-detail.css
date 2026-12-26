@@ -65,7 +65,7 @@
   border-color: rgba(245,245,244,.2);
 }
 .pkg-hero-content h1 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Fraunces', serif;
   font-size: clamp(38px, 5.5vw, 74px);
   font-weight: 600;
   color: var(--cream);

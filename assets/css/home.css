@@ -88,7 +88,7 @@
     backdrop-filter:blur(18px);
     -webkit-backdrop-filter:blur(18px);
     padding:14px 0;
-    box-shadow:0 2px 40px rgba(0,0,0,.35), 0 1px 0 rgba(217,164,65,.12);
+    box-shadow:0 2px 40px rgba(0,0,0,.35), 0 1px 0 rgba(var(--amber-rgb),.12);
     animation:none;
   }
   header.header-hero-overlay.scrolled .logo-img{
@@ -96,11 +96,11 @@
   }
   /* Btn outline adapts on hero (white glass) vs scrolled (amber) */
   header.header-hero-overlay .btn.btn-outline{
-    border-color:rgba(243,238,225,.55);
+    border-color:rgba(var(--cream-rgb),.55);
     color:var(--cream);
   }
   header.header-hero-overlay.scrolled .btn.btn-outline{
-    border-color:rgba(217,164,65,.6);
+    border-color:rgba(var(--amber-rgb),.6);
     color:var(--cream);
   }
   header.header-hero-overlay .btn.btn-outline:hover,
