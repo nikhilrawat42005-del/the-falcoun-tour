@@ -72,16 +72,21 @@
     if (heroParallax && ScrollTrigger) {
       heroParallax.setAttribute("data-motion-fx", "");
       if (state.allowFx) {
-        gsap.to(heroParallax, {
-          yPercent: 12,
-          ease: "none",
-          scrollTrigger: {
-            trigger: heroParallax,
-            start: "top top",
-            end: "bottom top",
-            scrub: true,
-          },
-        });
+        gsap.fromTo(
+          heroParallax,
+          { yPercent: -5, scale: 1.1 },
+          {
+            yPercent: 5,
+            scale: 1.1,
+            ease: "none",
+            scrollTrigger: {
+              trigger: heroParallax,
+              start: "top top",
+              end: "bottom top",
+              scrub: true,
+            },
+          }
+        );
       }
     }
   });

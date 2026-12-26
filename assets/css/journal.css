@@ -54,6 +54,8 @@
   html{
     scroll-behavior:smooth;
     overflow-x:clip; /* clip is safer than hidden — no stacking context side-effect */
+    background:var(--ink);
+    overscroll-behavior-y:none;
   }
   body{
     margin:0;

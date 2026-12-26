@@ -33,30 +33,36 @@
      * ---------------------------------------------------------------- */
     var heroBg = document.querySelector(".pkg-hero-bg");
     if (heroBg) {
+      var targetScale = state.allowFx && ScrollTrigger ? 1.1 : 1;
       if (state.allowReveal) {
         gsap.fromTo(
           heroBg,
-          { autoAlpha: 0, scale: 1.08 },
-          { autoAlpha: 1, scale: 1, duration: tokens.duration.slow, ease: tokens.ease.out }
+          { autoAlpha: 0, scale: 1.14 },
+          { autoAlpha: 1, scale: targetScale, duration: tokens.duration.slow, ease: tokens.ease.out }
         );
       } else {
-        gsap.set(heroBg, { autoAlpha: 1, scale: 1 });
+        gsap.set(heroBg, { autoAlpha: 1, scale: targetScale });
       }
 
       if (ScrollTrigger) {
         heroBg.setAttribute("data-motion-fx", "");
         if (state.allowFx) {
           var heroSection = heroBg.closest(".pkg-hero") || heroBg;
-          gsap.to(heroBg, {
-            yPercent: 10,
-            ease: "none",
-            scrollTrigger: {
-              trigger: heroSection,
-              start: "top top",
-              end: "bottom top",
-              scrub: true,
-            },
-          });
+          gsap.fromTo(
+            heroBg,
+            { yPercent: -5, scale: 1.1 },
+            {
+              yPercent: 5,
+              scale: 1.1,
+              ease: "none",
+              scrollTrigger: {
+                trigger: heroSection,
+                start: "top top",
+                end: "bottom top",
+                scrub: true,
+              },
+            }
+          );
         }
       }
     }

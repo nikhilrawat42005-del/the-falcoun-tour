@@ -14,7 +14,8 @@
   overflow: hidden;
   display: flex;
   align-items: flex-end;
-  margin-top: 72px; /* clear fixed header */
+  background: var(--ink);
+  padding-top: 88px;
 }
 .pkg-hero-bg {
   position: absolute;
@@ -29,7 +30,7 @@
 .pkg-hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(10,10,10,0.3) 0%, rgba(10,10,10,0.6) 50%, #0A0A0A 100%);
+  background: linear-gradient(180deg, rgba(10,10,10,0.68) 0%, rgba(10,10,10,0.28) 28%, rgba(10,10,10,0.6) 60%, #0A0A0A 100%);
 }
 .pkg-hero-content {
   position: relative;
